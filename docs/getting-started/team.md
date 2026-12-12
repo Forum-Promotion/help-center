@@ -17,7 +17,7 @@ nav_order: 4
 ### <font color="#49891E">Community Team</font>
 
 - [Allenafaith](https://forumpromotion.net/members/allenafaith.26639/) - **Team Leader**
-- [primrose](https://forumpromotion.net/members/primrose.61871/) - **Assistant Team Leader**
+- [Gizmo](https://forumpromotion.net/members/gizmo.18309/) - **Team Member**
 - [Phun](https://forumpromotion.net/members/phun.21062/) - **Team Member**
 - [PJMC1986](https://forumpromotion.net/members/pjmc1986.67925/) - **Team Member**
 - [Player One](https://forumpromotion.net/members/player-one.68406/) - **Team Member**
@@ -28,12 +28,10 @@ nav_order: 4
 - [Ravenfreak](https://forumpromotion.net/members/ravenfreak.15330/) - **Team Lead**
 - [The Cat Lady](https://forumpromotion.net/members/the-cat-lady.63217/) - **Team Lead Assistant**
 - [Eclipse](https://forumpromotion.net/members/eclipse.17876/) - **Team Member**
-- [Gizmo](https://forumpromotion.net/members/gizmo.18309/) - **Team Member**
 - [Heatman](https://forumpromotion.net/members/heatman.44107/) - **Team Member**
 - [Henrywrites](https://forumpromotion.net/members/henrywrites.40205/) - **Team Member**
 - [Ja sa bong](https://forumpromotion.net/members/ja-sa-bong.55611/) - **Team Member**
-- [Maya](https://forumpromotion.net/members/maya.65006/) - **Team Member**
-- [Xyphien](https://forumpromotion.net/members/xyphien.15234/) **Team Member**
+- [Maya](https://forumpromotion.net/members/maya.65006/) **Team Member**
 
 ### <font color="#f7acbb">Marketing Team</font>
 
