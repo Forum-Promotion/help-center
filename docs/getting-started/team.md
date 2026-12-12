@@ -19,7 +19,9 @@ nav_order: 4
 - [Allenafaith](https://forumpromotion.net/members/allenafaith.26639/) - **Team Leader**
 - [primrose](https://forumpromotion.net/members/primrose.61871/) - **Assistant Team Leader**
 - [Phun](https://forumpromotion.net/members/phun.21062/) - **Team Member**
-- [Revolved101](https://forumpromotion.net/members/revolved101.45533/) - **Team Member**
+- [PJMC1986](https://forumpromotion.net/members/pjmc1986.67925/) - **Team Member**
+- [Player One](https://forumpromotion.net/members/player-one.68406/) - **Team Member**
+- [primrose](https://forumpromotion.net/members/primrose.61871/) - **Team Member**
 
 ### <font color="#FF0000">Package Team</font>
 
@@ -33,7 +35,7 @@ nav_order: 4
 - [Maya](https://forumpromotion.net/members/maya.65006/) - **Team Member**
 - [Xyphien](https://forumpromotion.net/members/xyphien.15234/) **Team Member**
 
-### <font color="#E2703A">Graphics Team</font>
+### <font color="#f7acbb">Marketing Team</font>
 
 - [Felly](https://forumpromotion.net/members/felly.6882/) - **Team Member**
 
