@@ -21,7 +21,7 @@ nav_order: 4
 - [Phun](https://forumpromotion.net/members/phun.21062/) - **Team Member**
 - [PJMC1986](https://forumpromotion.net/members/pjmc1986.67925/) - **Team Member**
 - [Player One](https://forumpromotion.net/members/player-one.68406/) - **Team Member**
-- [primrose](https://forumpromotion.net/members/primrose.61871/) - **Team Member**
+- [Primrose](https://forumpromotion.net/members/primrose.61871/) - **Team Member**
 
 ### <font color="#FF0000">Package Team</font>
 
